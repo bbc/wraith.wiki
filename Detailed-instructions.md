@@ -1,7 +1,7 @@
-# Snappysnaps
+# Wraith
 
 ## How it works
-SnappySnaps uses PhantomJS to take screenshots of two chosen environments, such as a sandbox or localhost and another environment, such as a live site.  Once the two environments have been captured, imagemagick will output a diff image with highlighted changes to show any CSS changes.  This allows for regression testing of front end changes across multiple sites using multiple resolutions.  
+Wraith uses PhantomJS & SlimerJS to take screenshots of two chosen environments, such as a sandbox or localhost and another environment, such as a live site.  Once the two environments have been captured, imagemagick will output a diff image with highlighted changes to show any CSS changes.  This allows for regression testing of front end changes across multiple sites using multiple resolutions.  
 Below is an example of 2 BBC News pages compared with the differences coloured blue
 
 ![Example](https://github.com/BBC-News/snappysnaps/raw/master/320_diff.png)
@@ -38,4 +38,4 @@ Each pages screenshots will save to an individual folder per domain, so all page
 To aid in speed, there is also a text file called data.txt that will show the file names and the pixel difference.  This means for every changed pixel it will increment in one.  This helps to identify the big issues first, allowing for more targeted reviewing of the diff images.
 
 ## License
-SnappySnaps is available to everyone under the terms of the Apache 2.0 open source licence. Take a look at the LICENSE file in the code.
+Wraith is available to everyone under the terms of the Apache 2.0 open source licence. Take a look at the LICENSE file in the code.
