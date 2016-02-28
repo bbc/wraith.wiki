@@ -1,14 +1,18 @@
-Increment the version in `lib/wraith/version.rb`.
+1. Increment the version:
 
-Tag the release, i.e.
+`lib/wraith/version.rb`
+
+2. Commit and push the new version to Git.
+
+3. Tag the release, i.e.
 ```
 git tag -a v3.1.0 -m "description"
 git push --tags
 ```
 
-Then go to GitHub and fill out the release details properly.
+4. Go to GitHub and fill out the release details properly.
 
-Push the latest gem:
+5. Push the latest gem:
 ```
 gem build wraith.gemspec 
 gem push wraith-3.1.0.gem
